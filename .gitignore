@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Claude Code 本机配置（不随模板分发）
+.claude/settings.local.json
+
+# 装配输出区（Pandoc 产物，不入库）
+build/*
+!build/.gitkeep
+
+# gemini-dr 调研工作目录（如有）
+00-ideation/dr/
+
+# 临时文件
+*.tmp
